@@ -8,7 +8,7 @@
 ### Get meals
 ### Add meal
 ### Set Event
-####- ? VOTING SYSTEM?
-####- Meal
-####- Place
-####- Time
+- ? VOTING SYSTEM?
+- Meal
+- Place
+- Time
