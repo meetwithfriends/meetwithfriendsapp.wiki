@@ -17,7 +17,7 @@
 | FirstName |       |        |
 | LastName  |       |        |
 | passHash  |       |        |
-|           |       |        |
+| isAdmin   |       |        |
 |           |       |        |
 
 
@@ -25,6 +25,12 @@
 ***
 
 ## "Sessions" table structure
+| Column    | PK/FK | Note   |
+| --------- | ----- | ------ |
+| ID        | PK    |        |
+| userId    | FK    |        |
+| token     |       |        |
+| startDate |       |        |
 
 ***
 
