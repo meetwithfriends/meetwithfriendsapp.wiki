@@ -43,7 +43,7 @@
 | Id        | PK    |        |
 | CreatorId | FK    |        |
 | Note      |       |        |
-|           |       |        |
+| Avatar    |       | BLOB   |
 
 
 ***
