@@ -7,17 +7,19 @@
 * Meals
 * Places
 
+> By default all column names are using CamelCase
+
 ***
 
 ## "Users" table structure
 | Column    | PK/FK | Note   |
 | --------- | ----- | ------ |
-| ID        | PK    |        |
+| Id        | PK    |        |
 | Email     |       | Unique |
 | FirstName |       |        |
 | LastName  |       |        |
-| passHash  |       |        |
-| isAdmin   |       |        |
+| PassHash  |       |        |
+| IsAdmin   |       |        |
 |           |       |        |
 
 
@@ -27,24 +29,80 @@
 ## "Sessions" table structure
 | Column    | PK/FK | Note   |
 | --------- | ----- | ------ |
-| ID        | PK    |        |
-| userId    | FK    |        |
-| token     |       |        |
-| startDate |       |        |
+| Id        | PK    |        |
+| UserId    | FK    |        |
+| Token     |       |        |
+| StartDate |       |        |
+| DueDate   |       |        |
 
 ***
 
 ## "Groups" table structure
+| Column    | PK/FK | Note   |
+| --------- | ----- | ------ |
+| Id        | PK    |        |
+| CreatorId | FK    |        |
+| Note      |       |        |
+| AdminId   | FK    |        |
+|           |       |        |
+
 
 ***
 ## "Meetings" table structure
+| Column    | PK/FK | Note   |
+| --------- | ----- | ------ |
+| Id        | PK    |        |
+| DateTime  |       |        |
+| Name      |       |        |
+| GroupId   | FK    |        |
+| AdminId   |       |        |
 
 ***
 ## "MealProviders" table structure
+| Column    | PK/FK | Note   |
+| --------- | ----- | ------ |
+| Id        | PK    |        |
+| Name      | FK    |        |
+| Note      |       |        |
+| Address   |       |        |
+| Site      |       |        |
 
 ***
 ## "Meals" table structure
+| Column    | PK/FK | Note   |
+| --------- | ----- | ------ |
+| Id        | PK    |        |
+| Name      |       |        |
+| ProviderId| FK    |        |
+| Image     |       | BLOB   |
+|           |       |        |
+
 
 ***
 ## "Places" table structure
+| Column    | PK/FK | Note   |
+| --------- | ----- | ------ |
+| Id        | PK    |        |
+| Name      |       |        |
+| Address   |       |        |
+| Site      |       |        |
+|           |       |        |
+
+
+***
+## "MealsInMeetings" table structure
+| Column    | PK/FK | Note   |
+| --------- | ----- | ------ |
+| Id        | PK    |        |
+| MealId    | FK    |        |
+| MeetingId | FK    |        |
+| VotesNum  |       |        |
+
+## "PlacesInMeetings" table structure
+| Column    | PK/FK | Note   |
+| --------- | ----- | ------ |
+| Id        | PK    |        |
+| PlaceId   | FK    |        |
+| MeetingId | FK    |        |
+| VotesNum  |       |        |
 
