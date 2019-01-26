@@ -7,12 +7,12 @@
 ```JSON
 Request:
 {
-    "name": "AwesomeUser",
+    "email": "AwesomeUser@mail.com",
     "pass": "AwesomePass"
 }
 Response: 200 OK
 {
-    "name": "AwesomeUser",
+    "email": "AwesomeUser@mail.com",
     "token": "F2D052C796A264A666EE76B5350EB7BE"
 }
 ```
@@ -22,7 +22,7 @@ Response: 200 OK
 ```JSON
 Request:
 {
-    "name": "AwesomeUser",
+    "email": "AwesomeUser@mail.com",
     "pass": "AwesomePass"
 }
 Response: 200 OK
