@@ -43,19 +43,18 @@
 | Id        | PK    |        |
 | CreatorId | FK    |        |
 | Note      |       |        |
-| AdminId   | FK    |        |
 |           |       |        |
 
 
 ***
 ## "Meetings" table structure
-| Column    | PK/FK | Note   |
-| --------- | ----- | ------ |
-| Id        | PK    |        |
-| DateTime  |       |        |
-| Name      |       |        |
-| GroupId   | FK    |        |
-| AdminId   |       |        |
+| Column     | PK/FK | Note   |
+| ---------- | ----- | ------ |
+| Id         | PK    |        |
+| DateTime   |       |        |
+| Name       |       |        |
+| GroupId    | FK    |        |
+| CreatedById|       |        |
 
 ***
 ## "MealProviders" table structure
@@ -98,6 +97,7 @@
 | MeetingId | FK    |        |
 | VotesNum  |       |        |
 
+***
 ## "PlacesInMeetings" table structure
 | Column    | PK/FK | Note   |
 | --------- | ----- | ------ |
@@ -105,4 +105,13 @@
 | PlaceId   | FK    |        |
 | MeetingId | FK    |        |
 | VotesNum  |       |        |
+
+***
+## "UsersInGroups" table structure
+| Column    | PK/FK | Note   |
+| --------- | ----- | ------ |
+| Id        | PK    |        |
+| UserId    | FK    |        |
+| GroupId   | FK    |        |
+| IsAdmin   |       |        |
 
